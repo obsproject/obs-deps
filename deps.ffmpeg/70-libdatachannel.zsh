@@ -2,9 +2,9 @@ autoload -Uz log_debug log_error log_info log_status log_output
 
 ## Dependency Information
 local name='libdatachannel'
-local version='v0.24.2'
+local version='v0.25.0'
 local url='https://github.com/paullouisageneau/libdatachannel.git'
-local hash='4e4f4892dccb2a57fe3a490d0c9d958de4244e74'
+local hash='7652c88145fa41d23f41acbc8d0ae8916256e34a'
 
 ## Dependency Overrides
 local -i shared_libs=1
